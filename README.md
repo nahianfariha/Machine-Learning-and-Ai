@@ -8,8 +8,7 @@
 
 ## 📌 Overview
 
-This repository implements a **Movie Recommender System** using various **Machine Learning techniques** to provide personalized movie recommendations based on user preferences and historical data. Recommender systems are widely used in streaming platforms, e-commerce, and social platforms to suggest relevant content to users. :contentReference[oaicite:1]{index=1}
-
+This repository implements a **Movie Recommender System** to provide personalized movie recommendations based on user preferences and historical data. 
 ---
 
 ## 💡 Motivation
@@ -18,15 +17,6 @@ With the vast number of movies available today, users can easily be overwhelmed 
 - Movie metadata (genre, keywords)
 - User ratings or past preferences  
 - Similarities between movies and between users
-
----
-
-## 📊 Features
-
-- 🎯 **Content-based Filtering** – Recommend movies based on similarity between movie features.  
-- 🤝 **Collaborative Filtering** – Suggest movies based on patterns from similar users.  
-- 🔁 **Hybrid Methods** (if applicable) – Combines multiple techniques to improve accuracy.  
-- 📈 Evaluation of recommendation quality using common metrics.
 
 ---
 
@@ -47,14 +37,6 @@ With the vast number of movies available today, users can easily be overwhelmed 
 4. **Evaluation**  
    - Evaluate recommendations using appropriate metrics
 
-(Adjust this section based on your specific notebook/project implementation.)
-
----
-
-## 📁 Project Structure
-
-
-
 ---
 
 ## 🛠️ Tech Stack
@@ -73,13 +55,10 @@ With the vast number of movies available today, users can easily be overwhelmed 
 
 ## 🧪 Dataset
 
-Typically, Movie Recommender Systems use publicly available datasets such as **MovieLens** (various versions with ratings, tags, etc.). This project likely uses:
+Publicly available datasets :
 - `movies.csv`  
-- `ratings.csv`  
-(If using another dataset, update this section accordingly.)
-
-> MovieLens dataset is a standard benchmark for recommender systems projects. :contentReference[oaicite:2]{index=2}
-
+- `ratings.csv`
+  
 ---
 
 ## 🚀 Installation & Setup
